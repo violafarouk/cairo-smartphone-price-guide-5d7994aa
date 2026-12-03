@@ -46,7 +46,13 @@ const FEATURES = [
 ];
 
 function Index() {
-  const [messages, setMessages] = useState<ChatMessage[]>([]);
+  const [messages, setMessages] = useState<ChatMessage[]>([
+    {
+      id: "assistant-welcome",
+      role: "assistant",
+      text: "تحب تبيع ولا تشتري موبايل؟",
+    },
+  ]);
   const [input, setInput] = useState("");
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
@@ -164,26 +170,14 @@ function Index() {
               ))}
             </div>
 
-            <div
-              dir="rtl"
-              className="font-arabic mt-5 rounded-xl border border-dashed border-border bg-muted/45 px-5 py-4 text-right"
-            >
-              <p className="text-sm font-bold text-foreground">يقدر يساعدك في</p>
-              <ul className="mt-2 space-y-1 text-sm text-muted-foreground">
-                <li>· السعر العادل لموديل ومساحة معينة.</li>
-                <li>· هل السعر المطلوب لقطة ولا غالي.</li>
-                <li>· إزاي تفاصل وتتأكد من إيه قبل ما تدفع.</li>
-              </ul>
-            </div>
-
             <form onSubmit={handleSubmit} dir="rtl" className="font-arabic mt-5 flex gap-3">
               <input
                 type="text"
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                placeholder="اسأل عن سعر موبايل..."
-                aria-label="اسأل عن سعر موبايل"
-                className="flex-1 rounded-xl border border-input bg-background px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring"
+                placeholder="اكتب رسالتك هنا..."
+                aria-label="اكتب رسالتك هنا"
+                className="min-w-0 flex-1 rounded-xl border border-input bg-background px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring"
               />
               <button
                 type="submit"
