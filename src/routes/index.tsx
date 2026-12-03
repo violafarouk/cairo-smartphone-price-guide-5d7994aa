@@ -227,7 +227,7 @@ function Index() {
 
       <footer className="border-t border-border/80 py-7 text-sm text-muted-foreground">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-5 sm:flex-row sm:px-8">
-          <p>DEPI Graduation Project · Egyptian Used-Phone Price Intelligence</p>
+          <p>Souq Phone · Egyptian Smartphone Market Intelligence</p>
           <p>Built from real Egyptian listings</p>
         </div>
       </footer>
