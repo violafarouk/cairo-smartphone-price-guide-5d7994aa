@@ -176,6 +176,25 @@
   color: var(--hero-foreground);
 }
 
+.souq-phone-art {
+  animation: phone-float 7s ease-in-out infinite;
+}
+
+@keyframes phone-float {
+  0%, 100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(2deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .souq-phone-art {
+    animation: none;
+  }
+}
+
 .souq-card {
   background-color: var(--card);
   color: var(--card-foreground);

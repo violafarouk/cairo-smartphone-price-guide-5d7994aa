@@ -126,7 +126,7 @@ function Index() {
               <img
                 src={souqPhonesImg}
                 alt="Two silver smartphones showing the camera and screen"
-                className="w-44 sm:w-52 md:w-56 select-none object-contain drop-shadow-[0_24px_34px_var(--phone-shadow)]"
+                className="souq-phone-art w-44 sm:w-52 md:w-56 select-none object-contain drop-shadow-[0_24px_34px_var(--phone-shadow)]"
               />
             </div>
           </div>
